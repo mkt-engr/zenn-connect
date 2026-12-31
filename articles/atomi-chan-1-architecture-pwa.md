@@ -12,7 +12,7 @@ published: false
 
 自分は X、Instagram、TikTok、ブログ記事、YouTube など、あとで見たいものがいろいろありました。それを簡単にためておける仕組みが欲しくて、LINE に URL を送ると保存できる「アトミちゃん」を作りました。開発は Claude Code と一緒に進めています。
 
-この記事は全3回の1回目で、全体の構成と PWA 対応をまとめます。
+この記事では、アプリ全体の構成と PWA 対応をまとめます。
 
 ### この記事でわかること
 
@@ -135,8 +135,6 @@ await self.registration.navigationPreload?.disable();
 - navigation preload を使うなら、先読みの結果を使わないリクエストに注意する
 
 【作ってみた感想や、次にやりたいことを1〜2文】
-
-次の回は、画面と LINE の使い勝手の工夫をまとめます。
 
 ## 参考
 
